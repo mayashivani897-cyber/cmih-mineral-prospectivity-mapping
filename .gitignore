@@ -1,0 +1,24 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Large geospatial / raster files (exceed GitHub 100 MB limit)
+*.tif
+*.tiff
+*.shp
+*.dbf
+*.shx
+*.prj
+*.zip
+data/*.csv
+
+# IDE / OS files
+.vscode/
+Thumbs.db
+.DS_Store
