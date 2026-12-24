@@ -1,0 +1,1 @@
+# cmih-mineral-prospectivity-mapping
